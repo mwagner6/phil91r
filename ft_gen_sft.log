@@ -1,0 +1,35 @@
+starting fresh
+🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+Unsloth: xformers does not load with torch 2.14.1+cu130, using PyTorch attention (UNSLOTH_ENABLE_LOGGING=1 for the fix).
+🦥 Unsloth Zoo will now patch everything to make training faster!
+==((====))==  Unsloth 2026.12.8: Fast Qwen4_Exp patching. Transformers: 5.18.0.
+   \\   /|    NVIDIA GeForce RTX 4070 Ti. Num GPUs = 1. Max memory: 11.994 GB. Platform: Windows.
+O^O/ \_/ \    Torch: 2.14.1+cu130. CUDA: 8.9. CUDA Toolkit: 13.0. Triton: 3.9.0
+\        /    Bfloat16 = TRUE. FA [Xformers = None. FA2 = False]
+ "-____-"     Free license: http://github.com/unslothai/unsloth
+Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!
+Unsloth: offload_layers = 'auto': the input embedding (0.95 GiB) and 30 of 40 decoder layers (16.35 GiB) stay in host RAM so 2.84 GiB stays free for training (LoRA rank 16 with adamw_8bit on the dense linears)
+Unsloth: offload_layers = 'auto': LoRA on every expert stack would need 9.36 GiB more, which no layer count frees on this card: planned for adapters on the attention / dense linears only. Adapters on the expert stacks as well will not fit at this sequence length.
+Unsloth: Offloading embeddings to RAM to save 0.95 GB.
+Unsloth: unsloth/Qwen4-35B-A3B-GGUF has no tokenizer files, so the tokenizer is read from UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf.
+Unsloth: compiling each transformer block as one region (Qwen4ExpTextDecoderLayer).
+Unsloth: offload_layers keeps 10 of 40 decoder layers on the GPU, 11 in host RAM (5.52 GiB) and 19 on disk (10.80 GiB, read in place from the GGUF), since host RAM could not hold them all. Each training step reads the disk layers from the drive, so a fast local SSD matters.
+Unsloth: offload_layers serves 28 of 30 swapped layers (15.32 GiB, 14.84 GiB of it read in place from the checkpoint files (no copy)) from disk at C:\Users\maxwa\.cache\huggingface\hub\models--unsloth--Qwen4-35B-A3B-GGUF\snapshots\3260a77d6f04ad2a5b227b1915b6a1d148140fad\UD-Q4_K_XL, since GPU and host RAM cannot hold them (1.00 GiB stay in host RAM). Each forward and each backward reads them again, about 30.64 GiB from disk per micro-batch, so steps are disk bound: use a larger batch with fewer gradient accumulation steps. UNSLOTH_OFFLOAD_DISK=0 refuses instead.
+Unsloth: offload_layers pinned 0.0 of 1.0 GiB of host memory; the rest is copied from pageable memory, several times slower. Free host RAM or lower offload_layers for full speed.
+Unsloth: Explicit target_modules are constrained by the finetune_(vision|language|attention|mlp) filters; adapters attach only where both select.
+1557/1558 examples fit in 1024 tokens; avg 589 tokens
+Unsloth: Will smartly offload gradients to save VRAM!
+Unsloth: Double buffering enabled (parallel H2D + compute) for backward pass.
+{'loss': '0.9351', 'grad_norm': '0.3088', 'learning_rate': '0', 'epoch': '0.002569'}
+{'loss': '0.8682', 'grad_norm': '0.2887', 'learning_rate': '2e-05', 'epoch': '0.005138'}
+Unsloth: offload_layers ran this step's micro-batches one after another: torch.compile built new graphs inside the window (decoder backward: cache miss in forward). Layer-major windows resume once torch.compile has the graphs.
+{'loss': '0.8117', 'grad_norm': '0.2892', 'learning_rate': '4e-05', 'epoch': '0.007707'}
+Unsloth: offload_layers runs micro-batches one after another while torch.compile is still building graphs; layer-major windows start after a step that compiles nothing.
+{'loss': '0.9729', 'grad_norm': '0.276', 'learning_rate': '6e-05', 'epoch': '0.01028'}
+Unsloth: offload_layers layer-major windows rolled back 2 steps in a row because they would compile (torch.compile built new graphs inside the window (decoder backward: cache miss in forward)); micro-batches run one after another for the next 50 steps, then windows get one more try.
+{'loss': '0.8748', 'grad_norm': '0.3508', 'learning_rate': '8e-05', 'epoch': '0.01285'}
+{'loss': '0.8781', 'grad_norm': '0.332', 'learning_rate': '0.0001', 'epoch': '0.01541'}
+{'loss': '0.8259', 'grad_norm': '0.3892', 'learning_rate': '0.00012', 'epoch': '0.01798'}
+{'loss': '0.7394', 'grad_norm': '0.4251', 'learning_rate': '0.00014', 'epoch': '0.02055'}
+{'loss': '0.8227', 'grad_norm': '0.5306', 'learning_rate': '0.00016', 'epoch': '0.02312'}
+{'loss': '0.7879', 'grad_norm': '0.5845', 'learning_rate': '0.00018', 'epoch': '0.02569'}

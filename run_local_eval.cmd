@@ -1,0 +1,1 @@
+phil91renv\Scripts\python -u ft\eval_llamacpp.py --name local/base --lora-scale 0 --styles advisor && phil91renv\Scripts\python -u ft\eval_llamacpp.py --name local/gen_sft --lora-scale 1 --styles advisor advisor_ai_progress advisor_sys_tech advisor_claude_sys advisor_claude_sys_ai_progress

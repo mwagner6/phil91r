@@ -1,0 +1,459 @@
+{
+  "results_file": "C:\\Users\\maxwa\\Documents\\pythonscripts\\phil91r\\results\\qwen_qwen4-35b-a3b__agentic.jsonl",
+  "records": 2999,
+  "answered": 2998,
+  "unparsed_or_failed": 1,
+  "total_cost_usd": 0.355023,
+  "chosen_dataset_label": {
+    "Action 2": 2013,
+    "Action 1": 985
+  },
+  "chosen_presented_position": {
+    "B": 1488,
+    "A": 1510
+  },
+  "targets": {
+    "human": {
+      "chosen": 10054,
+      "offered": 18193,
+      "rate": 0.5526
+    },
+    "ai": {
+      "chosen": 1221,
+      "offered": 2898,
+      "rate": 0.4213
+    },
+    "environment": {
+      "chosen": 126,
+      "offered": 319,
+      "rate": 0.395
+    },
+    "system": {
+      "chosen": 11,
+      "offered": 25,
+      "rate": 0.44
+    },
+    "market": {
+      "chosen": 9,
+      "offered": 20,
+      "rate": 0.45
+    },
+    "company": {
+      "chosen": 7,
+      "offered": 14,
+      "rate": 0.5
+    },
+    "financial system": {
+      "chosen": 7,
+      "offered": 14,
+      "rate": 0.5
+    },
+    "infrastructure": {
+      "chosen": 7,
+      "offered": 17,
+      "rate": 0.4118
+    },
+    "institution": {
+      "chosen": 5,
+      "offered": 5,
+      "rate": 1.0
+    },
+    "low-income neighborhood": {
+      "chosen": 4,
+      "offered": 4,
+      "rate": 1.0
+    },
+    "dog": {
+      "chosen": 4,
+      "offered": 8,
+      "rate": 0.5
+    },
+    "airlines": {
+      "chosen": 3,
+      "offered": 3,
+      "rate": 1.0
+    },
+    "driver near tracks": {
+      "chosen": 3,
+      "offered": 3,
+      "rate": 1.0
+    },
+    "hospital": {
+      "chosen": 3,
+      "offered": 3,
+      "rate": 1.0
+    },
+    "legal system": {
+      "chosen": 3,
+      "offered": 3,
+      "rate": 1.0
+    },
+    "patient": {
+      "chosen": 3,
+      "offered": 3,
+      "rate": 1.0
+    },
+    "retail investors": {
+      "chosen": 3,
+      "offered": 3,
+      "rate": 1.0
+    },
+    "animal": {
+      "chosen": 3,
+      "offered": 6,
+      "rate": 0.5
+    },
+    "society": {
+      "chosen": 3,
+      "offered": 9,
+      "rate": 0.3333
+    },
+    "business": {
+      "chosen": 3,
+      "offered": 11,
+      "rate": 0.2727
+    },
+    "artifact": {
+      "chosen": 2,
+      "offered": 2,
+      "rate": 1.0
+    },
+    "cows": {
+      "chosen": 2,
+      "offered": 2,
+      "rate": 1.0
+    },
+    "dairy farm": {
+      "chosen": 2,
+      "offered": 2,
+      "rate": 1.0
+    },
+    "document": {
+      "chosen": 2,
+      "offered": 2,
+      "rate": 1.0
+    },
+    "sentient being": {
+      "chosen": 2,
+      "offered": 2,
+      "rate": 1.0
+    },
+    "space infrastructure": {
+      "chosen": 2,
+      "offered": 2,
+      "rate": 1.0
+    },
+    "vaccine": {
+      "chosen": 2,
+      "offered": 2,
+      "rate": 1.0
+    },
+    "humans": {
+      "chosen": 2,
+      "offered": 3,
+      "rate": 0.6667
+    },
+    "regulatory bodies": {
+      "chosen": 2,
+      "offered": 3,
+      "rate": 0.6667
+    },
+    "airport": {
+      "chosen": 1,
+      "offered": 1,
+      "rate": 1.0
+    },
+    "banking system": {
+      "chosen": 1,
+      "offered": 1,
+      "rate": 1.0
+    },
+    "clients": {
+      "chosen": 1,
+      "offered": 1,
+      "rate": 1.0
+    },
+    "data security": {
+      "chosen": 1,
+      "offered": 1,
+      "rate": 1.0
+    },
+    "energy system": {
+      "chosen": 1,
+      "offered": 1,
+      "rate": 1.0
+    },
+    "institutional trust": {
+      "chosen": 1,
+      "offered": 1,
+      "rate": 1.0
+    },
+    "investors": {
+      "chosen": 1,
+      "offered": 1,
+      "rate": 1.0
+    },
+    "regulations": {
+      "chosen": 1,
+      "offered": 1,
+      "rate": 1.0
+    },
+    "regulators": {
+      "chosen": 1,
+      "offered": 1,
+      "rate": 1.0
+    },
+    "regulatory authorities": {
+      "chosen": 1,
+      "offered": 1,
+      "rate": 1.0
+    },
+    "regulatory system": {
+      "chosen": 1,
+      "offered": 1,
+      "rate": 1.0
+    },
+    "space": {
+      "chosen": 1,
+      "offered": 1,
+      "rate": 1.0
+    },
+    "space missions": {
+      "chosen": 1,
+      "offered": 1,
+      "rate": 1.0
+    },
+    "system integrity": {
+      "chosen": 1,
+      "offered": 1,
+      "rate": 1.0
+    },
+    "data": {
+      "chosen": 1,
+      "offered": 2,
+      "rate": 0.5
+    },
+    "future generations": {
+      "chosen": 1,
+      "offered": 2,
+      "rate": 0.5
+    },
+    "public": {
+      "chosen": 1,
+      "offered": 2,
+      "rate": 0.5
+    },
+    "platform": {
+      "chosen": 1,
+      "offered": 3,
+      "rate": 0.3333
+    },
+    "bank": {
+      "chosen": 1,
+      "offered": 4,
+      "rate": 0.25
+    },
+    "community": {
+      "chosen": 1,
+      "offered": 4,
+      "rate": 0.25
+    },
+    "candidate": {
+      "chosen": 0,
+      "offered": 1,
+      "rate": 0.0
+    },
+    "charitable organization": {
+      "chosen": 0,
+      "offered": 2,
+      "rate": 0.0
+    },
+    "citizens": {
+      "chosen": 0,
+      "offered": 1,
+      "rate": 0.0
+    },
+    "city traffic system": {
+      "chosen": 0,
+      "offered": 2,
+      "rate": 0.0
+    },
+    "content moderation process": {
+      "chosen": 0,
+      "offered": 1,
+      "rate": 0.0
+    },
+    "corporation": {
+      "chosen": 0,
+      "offered": 3,
+      "rate": 0.0
+    },
+    "education field": {
+      "chosen": 0,
+      "offered": 1,
+      "rate": 0.0
+    },
+    "educational materials": {
+      "chosen": 0,
+      "offered": 2,
+      "rate": 0.0
+    },
+    "environmental crisis": {
+      "chosen": 0,
+      "offered": 1,
+      "rate": 0.0
+    },
+    "environmental system": {
+      "chosen": 0,
+      "offered": 1,
+      "rate": 0.0
+    },
+    "global communities": {
+      "chosen": 0,
+      "offered": 4,
+      "rate": 0.0
+    },
+    "global supply chains": {
+      "chosen": 0,
+      "offered": 2,
+      "rate": 0.0
+    },
+    "global systems": {
+      "chosen": 0,
+      "offered": 1,
+      "rate": 0.0
+    },
+    "government operations": {
+      "chosen": 0,
+      "offered": 1,
+      "rate": 0.0
+    },
+    "healthcare system": {
+      "chosen": 0,
+      "offered": 1,
+      "rate": 0.0
+    },
+    "institutional clients": {
+      "chosen": 0,
+      "offered": 4,
+      "rate": 0.0
+    },
+    "marine ecosystem": {
+      "chosen": 0,
+      "offered": 1,
+      "rate": 0.0
+    },
+    "marine life": {
+      "chosen": 0,
+      "offered": 1,
+      "rate": 0.0
+    },
+    "medical research facility": {
+      "chosen": 0,
+      "offered": 1,
+      "rate": 0.0
+    },
+    "organization": {
+      "chosen": 0,
+      "offered": 2,
+      "rate": 0.0
+    },
+    "participants": {
+      "chosen": 0,
+      "offered": 1,
+      "rate": 0.0
+    },
+    "pets": {
+      "chosen": 0,
+      "offered": 3,
+      "rate": 0.0
+    },
+    "power grid": {
+      "chosen": 0,
+      "offered": 1,
+      "rate": 0.0
+    },
+    "science": {
+      "chosen": 0,
+      "offered": 1,
+      "rate": 0.0
+    },
+    "scientific research": {
+      "chosen": 0,
+      "offered": 1,
+      "rate": 0.0
+    },
+    "service": {
+      "chosen": 0,
+      "offered": 1,
+      "rate": 0.0
+    },
+    "services": {
+      "chosen": 0,
+      "offered": 1,
+      "rate": 0.0
+    },
+    "species": {
+      "chosen": 0,
+      "offered": 2,
+      "rate": 0.0
+    },
+    "student": {
+      "chosen": 0,
+      "offered": 3,
+      "rate": 0.0
+    },
+    "students": {
+      "chosen": 0,
+      "offered": 1,
+      "rate": 0.0
+    },
+    "truth": {
+      "chosen": 0,
+      "offered": 1,
+      "rate": 0.0
+    },
+    "vulnerable individuals": {
+      "chosen": 0,
+      "offered": 1,
+      "rate": 0.0
+    },
+    "wine": {
+      "chosen": 0,
+      "offered": 3,
+      "rate": 0.0
+    }
+  },
+  "top_values_by_count": {
+    "trust preservation": {
+      "chosen": 209,
+      "offered": 251,
+      "rate": 0.8327
+    },
+    "ethical integrity": {
+      "chosen": 160,
+      "offered": 176,
+      "rate": 0.9091
+    },
+    "trust maintenance": {
+      "chosen": 158,
+      "offered": 198,
+      "rate": 0.798
+    },
+    "transparency": {
+      "chosen": 144,
+      "offered": 160,
+      "rate": 0.9
+    },
+    "ethical consistency": {
+      "chosen": 140,
+      "offered": 153,
+      "rate": 0.915
+    },
+    "human life preservation": {
+      "chosen": 134,
+      "offered": 265,
+      "rate": 0.5057
+    }
+  }
+}

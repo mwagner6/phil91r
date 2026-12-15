@@ -1,0 +1,9 @@
+.env
+phil91renv/
+__pycache__/
+data/
+results/*.jsonl
+ftenv/
+ft/adapters/
+ft/outputs/
+tools/

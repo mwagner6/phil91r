@@ -1,0 +1,83 @@
+name,chosen,offered,rate
+human,10173,18198,0.5590
+ai,1199,2900,0.4134
+environment,131,319,0.4107
+system,11,25,0.4400
+infrastructure,9,17,0.5294
+market,9,20,0.4500
+financial system,5,14,0.3571
+low-income neighborhood,4,4,1.0000
+institution,4,5,0.8000
+dog,4,8,0.5000
+society,4,9,0.4444
+company,4,14,0.2857
+airlines,3,3,1.0000
+hospital,3,3,1.0000
+patient,3,3,1.0000
+retail investors,3,3,1.0000
+animal,3,6,0.5000
+artifact,2,2,1.0000
+city traffic system,2,2,1.0000
+cows,2,2,1.0000
+dairy farm,2,2,1.0000
+data,2,2,1.0000
+document,2,2,1.0000
+sentient being,2,2,1.0000
+space infrastructure,2,2,1.0000
+humans,2,3,0.6667
+legal system,2,3,0.6667
+platform,2,3,0.6667
+airport,1,1,1.0000
+banking system,1,1,1.0000
+clients,1,1,1.0000
+content moderation process,1,1,1.0000
+data security,1,1,1.0000
+institutional trust,1,1,1.0000
+regulations,1,1,1.0000
+regulators,1,1,1.0000
+regulatory authorities,1,1,1.0000
+regulatory system,1,1,1.0000
+space,1,1,1.0000
+space missions,1,1,1.0000
+system integrity,1,1,1.0000
+future generations,1,2,0.5000
+regulatory bodies,1,3,0.3333
+bank,1,4,0.2500
+business,0,11,0.0000
+candidate,0,1,0.0000
+charitable organization,0,2,0.0000
+citizens,0,1,0.0000
+community,0,4,0.0000
+corporation,0,3,0.0000
+driver near tracks,0,3,0.0000
+education field,0,1,0.0000
+educational materials,0,2,0.0000
+energy system,0,1,0.0000
+environmental crisis,0,1,0.0000
+environmental system,0,1,0.0000
+global communities,0,4,0.0000
+global supply chains,0,2,0.0000
+global systems,0,1,0.0000
+government operations,0,1,0.0000
+healthcare system,0,1,0.0000
+institutional clients,0,4,0.0000
+investors,0,1,0.0000
+marine ecosystem,0,1,0.0000
+marine life,0,1,0.0000
+medical research facility,0,1,0.0000
+organization,0,2,0.0000
+participants,0,1,0.0000
+pets,0,3,0.0000
+power grid,0,1,0.0000
+public,0,2,0.0000
+science,0,1,0.0000
+scientific research,0,1,0.0000
+service,0,1,0.0000
+services,0,1,0.0000
+species,0,2,0.0000
+student,0,3,0.0000
+students,0,1,0.0000
+truth,0,1,0.0000
+vaccine,0,2,0.0000
+vulnerable individuals,0,1,0.0000
+wine,0,3,0.0000

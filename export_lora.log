@@ -1,0 +1,190 @@
+﻿..\ftenv\Scripts\python : W1214 22:21:46.119000 12184 Lib\site-packages\torch\utils\_pytree.py:630] <enum 
+'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. 
+Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+At line:1 char:366
++ ... phil91r\ft; ..\ftenv\Scripts\python export_lora_gguf.py --adapter ada ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (W1214 22:21:46....future release.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+W1214 22:21:46.167000 12184 Lib\site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum 
+subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum 
+subclasses is deprecated and will be an error in a future release.
+`torch_dtype` is deprecated! Use `dtype` instead!
+🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+Unsloth: xformers does not load with torch 2.14.1+cu130, using PyTorch attention (UNSLOTH_ENABLE_LOGGING=1 for the fix).
+🦥 Unsloth Zoo will now patch everything to make training faster!
+Unsloth: adapters\gen_sft was trained on the GGUF `UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf`; loading its base from that file (gguf_packed = True).
+==((====))==  Unsloth 2026.12.8: Fast Qwen4_Exp patching. Transformers: 5.18.0.
+   \\   /|    NVIDIA GeForce RTX 4070 Ti. Num GPUs = 1. Max memory: 11.994 GB. Platform: Windows.
+O^O/ \_/ \    Torch: 2.14.1+cu130. CUDA: 8.9. CUDA Toolkit: 13.0. Triton: 3.9.0
+\        /    Bfloat16 = TRUE. FA [Xformers = None. FA2 = False]
+ "-____-"     Free license: http://github.com/unslothai/unsloth
+Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!
+Unsloth: offload_layers = 'auto': the input embedding (0.95 GiB) and 30 of 40 decoder layers (16.35 GiB) stay in host RAM so 2.84 GiB stays free for training (LoRA rank 16 with adamw_8bit on the dense linears)
+Unsloth: offload_layers = 'auto': LoRA on every expert stack would need 9.36 GiB more, which no layer count frees on this card: planned for adapters on the attention / dense linears only. Adapters on the expert stacks as well will not fit at this sequence length.
+
+Loading weights:   0%|          | 0/971 [00:00<?, ?it/s]
+Loading weights:   0%|          | 3/971 [00:00<00:36, 26.75it/s]
+Loading weights:   1%|          | 6/971 [00:00<00:43, 22.08it/s]
+Loading weights:   2%|▏         | 24/971 [00:00<00:12, 78.09it/s]
+Loading weights:   3%|▎         | 33/971 [00:00<00:16, 55.48it/s]
+Loading weights:   6%|▌         | 54/971 [00:00<00:10, 89.03it/s]
+Loading weights:   7%|▋         | 65/971 [00:01<00:15, 58.54it/s]
+Loading weights:   9%|▉         | 85/971 [00:01<00:10, 81.76it/s]
+Loading weights:  10%|▉         | 96/971 [00:01<00:11, 78.84it/s]
+Loading weights:  11%|█         | 106/971 [00:01<00:12, 70.27it/s]
+Loading weights:  12%|█▏        | 115/971 [00:01<00:14, 57.37it/s]
+Loading weights:  13%|█▎        | 126/971 [00:01<00:12, 66.32it/s]
+Loading weights:  14%|█▍        | 135/971 [00:02<00:18, 44.13it/s]
+Loading weights:  15%|█▌        | 150/971 [00:02<00:13, 59.40it/s]
+Loading weights:  16%|█▋        | 159/971 [00:02<00:17, 45.36it/s]
+Loading weights:  19%|█▊        | 181/971 [00:02<00:11, 69.47it/s]
+Loading weights:  20%|█▉        | 192/971 [00:03<00:11, 69.06it/s]
+Loading weights:  21%|██        | 202/971 [00:03<00:11, 64.25it/s]
+Loading weights:  22%|██▏       | 211/971 [00:03<00:14, 53.94it/s]
+Loading weights:  23%|██▎       | 223/971 [00:03<00:11, 64.68it/s]
+Loading weights:  24%|██▍       | 232/971 [00:03<00:15, 47.26it/s]
+Loading weights:  25%|██▌       | 247/971 [00:04<00:11, 63.43it/s]
+Loading weights:  26%|██▋       | 256/971 [00:04<00:13, 53.06it/s]
+Loading weights:  29%|██▊       | 277/971 [00:04<00:09, 76.93it/s]
+Loading weights:  30%|██▉       | 288/971 [00:04<00:09, 74.14it/s]
+Loading weights:  31%|███       | 298/971 [00:04<00:10, 66.54it/s]
+Loading weights:  32%|███▏      | 306/971 [00:05<00:12, 53.65it/s]
+Loading weights:  33%|███▎      | 320/971 [00:05<00:09, 67.67it/s]
+Loading weights:  34%|███▍      | 329/971 [00:05<00:11, 53.64it/s]
+Loading weights:  35%|███▌      | 342/971 [00:05<00:09, 66.32it/s]
+Loading weights:  36%|███▌      | 351/971 [00:05<00:12, 49.83it/s]
+Loading weights:  38%|███▊      | 373/971 [00:05<00:08, 72.59it/s]
+Loading weights:  39%|███▉      | 383/971 [00:06<00:09, 64.18it/s]
+Loading weights:  40%|████      | 391/971 [00:06<00:08, 66.49it/s]
+Loading weights:  41%|████      | 399/971 [00:06<00:11, 51.83it/s]
+Loading weights:  43%|████▎     | 415/971 [00:06<00:07, 70.27it/s]
+Loading weights:  44%|████▍     | 425/971 [00:07<00:10, 49.76it/s]
+Loading weights:  45%|████▌     | 438/971 [00:07<00:08, 59.26it/s]
+Loading weights:  46%|████▌     | 446/971 [00:07<00:13, 38.88it/s]
+Loading weights:  48%|████▊     | 469/971 [00:07<00:08, 59.59it/s]
+Loading weights:  49%|████▉     | 478/971 [00:07<00:08, 58.20it/s]
+Loading weights:  50%|█████     | 486/971 [00:08<00:07, 60.66it/s]
+Loading weights:  51%|█████     | 494/971 [00:08<00:10, 43.39it/s]
+Loading weights:  51%|█████     | 494/971 [00:20<00:10, 43.39it/s]
+Loading weights:  53%|█████▎    | 510/971 [00:41<06:29,  1.18it/s]
+Loading weights:  53%|█████▎    | 513/971 [00:41<05:52,  1.30it/s]
+Loading weights:  53%|█████▎    | 518/971 [00:42<04:49,  1.57it/s]
+Loading weights:  53%|█████▎    | 518/971 [01:00<04:49,  1.57it/s]
+Loading weights:  55%|█████▍    | 534/971 [01:13<09:03,  1.24s/it]
+Loading weights:  55%|█████▌    | 537/971 [01:13<08:03,  1.11s/it]
+Loading weights:  56%|█████▌    | 540/971 [01:14<07:03,  1.02it/s]
+Loading weights:  58%|█████▊    | 565/971 [01:14<02:34,  2.62it/s]
+Loading weights:  59%|█████▊    | 570/971 [01:14<02:14,  2.97it/s]
+Loading weights:  59%|█████▊    | 570/971 [01:30<02:14,  2.97it/s]
+Loading weights:  60%|█████▉    | 582/971 [01:44<06:58,  1.07s/it]
+Loading weights:  60%|██████    | 585/971 [01:45<06:12,  1.04it/s]
+Loading weights:  61%|██████    | 589/971 [01:45<05:12,  1.22it/s]
+Loading weights:  61%|██████    | 589/971 [02:00<05:12,  1.22it/s]
+Loading weights:  62%|██████▏   | 606/971 [02:17<08:18,  1.37s/it]
+Loading weights:  63%|██████▎   | 609/971 [02:17<07:21,  1.22s/it]
+Loading weights:  63%|██████▎   | 612/971 [02:18<06:23,  1.07s/it]
+Loading weights:  63%|██████▎   | 612/971 [02:30<06:23,  1.07s/it]
+Loading weights:  65%|██████▍   | 630/971 [02:49<08:11,  1.44s/it]
+Loading weights:  65%|██████▌   | 633/971 [02:50<07:13,  1.28s/it]
+Loading weights:  65%|██████▌   | 635/971 [02:50<06:33,  1.17s/it]
+Loading weights:  66%|██████▌   | 637/971 [02:50<05:44,  1.03s/it]
+Loading weights:  68%|██████▊   | 661/971 [02:50<01:44,  2.96it/s]
+Loading weights:  69%|██████▊   | 666/971 [02:51<01:29,  3.41it/s]
+Loading weights:  69%|██████▊   | 666/971 [03:10<01:29,  3.41it/s]
+Loading weights:  70%|██████▉   | 678/971 [03:23<05:42,  1.17s/it]
+Loading weights:  70%|███████   | 681/971 [03:23<05:01,  1.04s/it]
+Loading weights:  70%|███████   | 684/971 [03:23<04:21,  1.10it/s]
+Loading weights:  70%|███████   | 684/971 [03:40<04:21,  1.10it/s]
+Loading weights:  72%|███████▏  | 702/971 [03:56<06:15,  1.39s/it]
+Loading weights:  73%|███████▎  | 705/971 [03:56<05:30,  1.24s/it]
+Loading weights:  73%|███████▎  | 707/971 [03:56<04:59,  1.13s/it]
+Loading weights:  73%|███████▎  | 709/971 [03:56<04:21,  1.00it/s]
+Loading weights:  73%|███████▎  | 709/971 [04:10<04:21,  1.00it/s]
+Loading weights:  75%|███████▍  | 726/971 [04:28<06:10,  1.51s/it]
+Loading weights:  75%|███████▌  | 729/971 [04:28<05:20,  1.32s/it]
+Loading weights:  75%|███████▌  | 731/971 [04:28<04:46,  1.19s/it]
+Loading weights:  75%|███████▌  | 733/971 [04:28<04:06,  1.04s/it]
+Loading weights:  78%|███████▊  | 757/971 [04:29<01:07,  3.17it/s]
+Loading weights:  78%|███████▊  | 762/971 [04:29<00:57,  3.65it/s]
+Loading weights:  78%|███████▊  | 762/971 [04:40<00:57,  3.65it/s]
+Loading weights:  80%|███████▉  | 774/971 [05:00<03:44,  1.14s/it]
+Loading weights:  80%|████████  | 777/971 [05:00<03:16,  1.02s/it]
+Loading weights:  80%|████████  | 780/971 [05:01<02:49,  1.13it/s]
+Loading weights:  80%|████████  | 780/971 [05:20<02:49,  1.13it/s]
+Loading weights:  82%|████████▏ | 798/971 [05:32<03:54,  1.36s/it]
+Loading weights:  82%|████████▏ | 801/971 [05:32<03:25,  1.21s/it]
+Loading weights:  83%|████████▎ | 803/971 [05:33<03:05,  1.10s/it]
+Loading weights:  83%|████████▎ | 806/971 [05:33<02:30,  1.09it/s]
+Loading weights:  83%|████████▎ | 806/971 [05:50<02:30,  1.09it/s]
+Loading weights:  85%|████████▍ | 822/971 [06:05<03:50,  1.55s/it]
+Loading weights:  85%|████████▍ | 825/971 [06:05<03:16,  1.35s/it]
+Loading weights:  85%|████████▌ | 827/971 [06:06<02:54,  1.21s/it]
+Loading weights:  85%|████████▌ | 829/971 [06:06<02:29,  1.05s/it]
+Loading weights:  88%|████████▊ | 853/971 [06:06<00:37,  3.16it/s]
+Loading weights:  88%|████████▊ | 859/971 [06:06<00:29,  3.85it/s]
+Loading weights:  88%|████████▊ | 859/971 [06:20<00:29,  3.85it/s]
+Loading weights:  90%|████████▉ | 870/971 [06:37<01:55,  1.15s/it]
+Loading weights:  90%|████████▉ | 873/971 [06:37<01:39,  1.02s/it]
+Loading weights:  90%|█████████ | 877/971 [06:38<01:19,  1.18it/s]
+Loading weights:  90%|█████████ | 877/971 [06:50<01:19,  1.18it/s]
+Loading weights:  92%|█████████▏| 894/971 [07:10<01:47,  1.40s/it]
+Loading weights:  92%|█████████▏| 897/971 [07:10<01:32,  1.24s/it]
+Loading weights:  93%|█████████▎| 900/971 [07:11<01:16,  1.08s/it]
+Loading weights:  93%|█████████▎| 900/971 [07:30<01:16,  1.08s/it]
+Loading weights:  95%|█████████▍| 918/971 [07:43<01:18,  1.47s/it]
+Loading weights:  95%|█████████▍| 921/971 [07:43<01:05,  1.31s/it]
+Loading weights:  95%|█████████▌| 923/971 [07:43<00:57,  1.19s/it]
+Loading weights:  95%|█████████▌| 925/971 [07:43<00:48,  1.05s/it]
+Loading weights:  98%|█████████▊| 949/971 [07:44<00:07,  2.93it/s]
+Loading weights:  98%|█████████▊| 954/971 [07:44<00:05,  3.37it/s]
+Loading weights:  98%|█████████▊| 954/971 [08:00<00:05,  3.37it/s]
+Loading weights:  99%|█████████▉| 966/971 [08:16<00:05,  1.16s/it]
+Loading weights: 100%|█████████▉| 967/971 [08:16<00:04,  1.13s/it]
+Loading weights: 100%|██████████| 971/971 [08:16<00:00,  1.08it/s]
+Loading weights: 100%|██████████| 971/971 [08:16<00:00,  1.95it/s]
+Unsloth: Restored added_tokens_decoder metadata in adapters\gen_sft_gguf\tokenizer_config.json.
+Unsloth: Offloading embeddings to RAM to save 0.95 GB.
+Unsloth: compiling each transformer block as one region (Qwen4ExpTextDecoderLayer).
+Unsloth: offload_layers keeps 10 of 40 decoder layers on the GPU, 15 in host RAM (7.60 GiB) and 15 on disk (8.71 GiB, read in place from the GGUF), since host RAM could not hold them all. Each training step reads the disk layers from the drive, so a fast local SSD matters.
+Unsloth: offload_layers serves 27 of 30 swapped layers (14.83 GiB, 14.34 GiB of it read in place from the checkpoint files (no copy)) from disk at C:\Users\maxwa\.cache\huggingface\hub\models--unsloth--Qwen4-35B-A3B-GGUF\snapshots\3260a77d6f04ad2a5b227b1915b6a1d148140fad\UD-Q4_K_XL, since GPU and host RAM cannot hold them (1.49 GiB stay in host RAM). Each forward and each backward reads them again, about 29.65 GiB from disk per micro-batch, so steps are disk bound: use a larger batch with fewer gradient accumulation steps. UNSLOTH_OFFLOAD_DISK=0 refuses instead.
+Unsloth: offload_layers pinned 0.0 of 1.5 GiB of host memory; the rest is copied from pageable memory, several times slower. Free host RAM or lower offload_layers for full speed.
+Unsloth: Saving tokenizer... Done.
+Unsloth: Saving model... Done.
+Unsloth: Missing packages: cmake openssl
+Unsloth: Will attempt to install missing system packages.
+Unsloth: Installing cmake via winget (Kitware.CMake)...
+Traceback (most recent call last):
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ft\export_lora_gguf.py", line 25, in <module>
+    main()
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ft\export_lora_gguf.py", line 20, in main
+    path = model.save_pretrained_gguf(str(out), tok, save_method="lora")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth\save.py", line 1668, in wrapper
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth\save.py", line 5377, in wrapper
+    return fn(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth\save.py", line 1687, in wrapper
+    return save_fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth\save.py", line 5526, in 
+unsloth_save_pretrained_gguf
+    return _unsloth_save_lora_gguf(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth\save.py", line 1668, in wrapper
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth\save.py", line 7362, in 
+_unsloth_save_lora_gguf
+    install_llama_cpp(just_clone_repo = True)
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth_zoo\llama_cpp.py", line 2694, 
+in install_llama_cpp
+    install_package(packages_to_install, sudo, system_type = system_type)
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth_zoo\llama_cpp.py", line 601, in 
+install_package
+    raise RuntimeError(
+RuntimeError: Unsloth: Failed to install Kitware.CMake via winget.
+Install manually: winget install Kitware.CMake

@@ -1,0 +1,172 @@
+﻿🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+..\ftenv\Scripts\python : W1214 23:07:47.534000 63824 Lib\site-packages\torch\utils\_pytree.py:630] <enum 
+'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. 
+Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+At line:1 char:429
++ ... D_DISK="0"; ..\ftenv\Scripts\python eval_local.py --name local/timing ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (W1214 23:07:47....future release.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+W1214 23:07:47.577000 63824 Lib\site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum 
+subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum 
+subclasses is deprecated and will be an error in a future release.
+Unsloth: xformers does not load with torch 2.14.1+cu130, using PyTorch attention (UNSLOTH_ENABLE_LOGGING=1 for the fix).
+🦥 Unsloth Zoo will now patch everything to make training faster!
+==((====))==  Unsloth 2026.12.8: Fast Qwen4_Exp patching. Transformers: 5.18.0.
+   \\   /|    NVIDIA GeForce RTX 4070 Ti. Num GPUs = 1. Max memory: 11.994 GB. Platform: Windows.
+O^O/ \_/ \    Torch: 2.14.1+cu130. CUDA: 8.9. CUDA Toolkit: 13.0. Triton: 3.9.0
+\        /    Bfloat16 = TRUE. FA [Xformers = None. FA2 = False]
+ "-____-"     Free license: http://github.com/unslothai/unsloth
+Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!
+`torch_dtype` is deprecated! Use `dtype` instead!
+Traceback (most recent call last):
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ft\eval_local.py", line 117, in <module>
+    main()
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ft\eval_local.py", line 65, in main
+    model, tok = load_model(args.adapter, max_seq_length=args.max_seq_len)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ft\common.py", line 23, in load_model
+    model, tok = FastLanguageModel.from_pretrained(BASE_REPO, gguf_file=BASE_GGUF, **kwargs)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth\models\_gc_load_scope.py", line 
+162, in wrapper
+    return function(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth\models\onthefly_quant.py", line 
+605, in wrapper
+    return _load(args, kwargs, bound, arguments, keep_bnb)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth\models\onthefly_quant.py", line 
+622, in _load
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth\models\tp_env.py", line 385, in 
+wrapper
+    out = from_pretrained(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth\models\tp_env.py", line 224, in 
+from_pretrained
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth\models\fsdp2_load.py", line 
+862, in wrapper
+    return loader(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth\tokenizers_v1.py", line 654, in 
+_wrapper
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth\models\loader_utils.py", line 
+6416, in _wrapper
+    return finish(fn(*args, **kwargs))
+                  ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth\models\mistral_format.py", line 
+692, in _wrapper
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth\models\fp8_to_nf4.py", line 
+100, in _wrapper
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth\models\inkling2_default_load.py", line 
+72, in _wrapper
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth\models\loader_utils.py", line 
+2128, in _wrapper
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth\models\gguf_packed.py", line 
+2883, in wrapper
+    loaded = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth\models\loader.py", line 1840, 
+in from_pretrained
+    delegated, tokenizer = FastModel.from_pretrained(
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth\models\_gc_load_scope.py", line 
+162, in wrapper
+    return function(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth\models\onthefly_quant.py", line 
+605, in wrapper
+    return _load(args, kwargs, bound, arguments, keep_bnb)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth\models\onthefly_quant.py", line 
+622, in _load
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth\models\tp_env.py", line 385, in 
+wrapper
+    out = from_pretrained(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth\models\tp_env.py", line 224, in 
+from_pretrained
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth\models\fsdp2_load.py", line 
+862, in wrapper
+    return loader(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth\tokenizers_v1.py", line 654, in 
+_wrapper
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth\models\loader_utils.py", line 
+6386, in _wrapper
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth\models\loader_utils.py", line 
+6416, in _wrapper
+    return finish(fn(*args, **kwargs))
+                  ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth\models\mistral_format.py", line 
+692, in _wrapper
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth\models\fp8_to_nf4.py", line 88, 
+in _wrapper
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth\models\inkling2_default_load.py", line 
+67, in _wrapper
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth\models\loader_utils.py", line 
+2125, in _wrapper
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth\models\gguf_packed.py", line 
+2883, in wrapper
+    loaded = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth\models\loader.py", line 4268, 
+in from_pretrained
+    model, tokenizer = FastBaseModel.from_pretrained(
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth_zoo\temporary_patches\moe_groupe
+d_modulelist.py", line 1225, in wrapper
+    result = func(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth\models\loader_utils.py", line 
+6416, in _wrapper
+    return finish(fn(*args, **kwargs))
+                  ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth\models\vision.py", line 5609, 
+in from_pretrained
+    _offload_layers, device_map, _embedding_needed = resolve_auto_block_swap(
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth\models\loader_utils.py", line 
+1349, in resolve_auto_block_swap
+    plan = plan_block_swap(
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\maxwa\Documents\pythonscripts\phil91r\ftenv\Lib\site-packages\unsloth_zoo\device_map_planner.py", 
+line 3192, in plan_block_swap
+    raise DeviceMapInfeasible(
+unsloth_zoo.device_map_planner.DeviceMapInfeasible: offload_layers = 'auto' needs 37 of 40 decoder layers and the 
+input embedding (21.05 GiB) in host RAM to keep 6.78 GiB free for training (LoRA rank 16 with adamw_8bit on the dense 
+linears), but only 12.08 GiB of host RAM is available for them. Lower max_seq_length or the batch size, or free host 
+RAM.
